@@ -1,0 +1,39 @@
+BLOOPS End-User License Agreement
+
+Copyright (c) 2026 Erts57. All rights reserved.
+
+This license covers the BLOOPS game, the BLOOPS dedicated server, and every
+file distributed in this repository (together, the "Software"). The Software is
+provided in compiled form only.
+
+1. Permission. You may download, install and run the Software on any number of
+   your own devices, for personal, non-commercial use. You may run the dedicated
+   server to host worlds that other people play for free.
+
+2. Restrictions. You may not:
+   a. sell, rent, sublicense or otherwise commercially exploit the Software, or
+      charge people for access to a server running it;
+   b. redistribute the Software or copies of it. Link to this repository's
+      Releases page instead;
+   c. modify the Software, or decompile, disassemble, reverse engineer or
+      otherwise try to extract its source code, except where the law gives you
+      that right despite this restriction;
+   d. remove or alter any copyright or license notice.
+
+3. Ownership. The Software, including its art, music, text and data, is owned
+   by Erts57 and is licensed to you, not sold. All rights not expressly granted
+   are reserved.
+
+4. Your worlds. You own the save files and worlds you create. You may back
+   them up and move them freely.
+
+5. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR
+   PURPOSE AND NON-INFRINGEMENT. YOU RUN IT AT YOUR OWN RISK.
+
+6. Limit of liability. IN NO EVENT IS THE AUTHOR LIABLE FOR ANY CLAIM, DAMAGES
+   OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, INCLUDING LOSS OF
+   SAVE DATA.
+
+7. Termination. This license ends automatically if you break its terms. Then
+   you must delete all copies of the Software.
