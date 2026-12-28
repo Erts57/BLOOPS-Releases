@@ -2,6 +2,32 @@
 
 What changed in each version of BLOOPS, newest first.
 
+## 1.4.0 - December 27, 2026
+
+Survival bites back.
+
+### New
+
+- Hunger, thirst and cold hit much faster, so food, water and a fire matter from day one.
+- The desert is thirstier by day but safe to cross at night.
+- Harder difficulties make you hungrier, thirstier and colder faster.
+
+### Buffs
+
+- A campfire only overheats you in the desert, so a night at camp stays comfortable.
+- Food and water changes
+  - Meals, coconuts and apples fill you more.
+  - Water bottles fill you a bit less.
+  - Raw meat and eel poisons less often.
+
+### Nerfs
+
+- Starving, dehydration, freezing and overheating hurt faster.
+
+### Fixes
+
+- Fixed some issues with picking up items and destroying props.
+
 ## 1.3.0 - December 27, 2026
 
 Shovels, glass and steadier servers.
