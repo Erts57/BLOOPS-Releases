@@ -2,6 +2,16 @@
 
 What changed in each version of BLOOPS, newest first.
 
+## 1.2.2 - December 27, 2026
+
+Server fixes and polish.
+
+### Fixes
+
+- On a server, trees, grass and rocks in newly loaded areas could stop breaking. They now work everywhere.
+- Inventory, menus and the pause screen scroll with the same scroll bar as the rest of the game, including on phones.
+- The title screen's seated figures face the fire from whatever heat source the camp has.
+
 ## 1.2.1 - December 27, 2026
 
 Server admin tools and fixes.
