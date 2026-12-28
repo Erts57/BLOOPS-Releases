@@ -2,6 +2,19 @@
 
 What changed in each version of BLOOPS, newest first.
 
+## 1.2.1 - December 27, 2026
+
+Server admin tools and fixes.
+
+### New
+
+- Server admins get more cheats: give, heal, god, teleport, spawn, time and weather.
+
+### Fixes
+
+- On a server, your own name tag and what NPCs call you now use the username you picked.
+- Server messages show in the chat console.
+
 ## 1.2.0 - December 27, 2026
 
 A new look for menus, inventory, HUD, and the website.
