@@ -2,6 +2,29 @@
 
 What changed in each version of BLOOPS, newest first.
 
+## 1.3.0 - December 27, 2026
+
+Shovels, glass and steadier servers.
+
+### New
+
+- World map
+  - Tap the minimap or press M to open it.
+  - Your head marks where you are, and a house marks home.
+- Wooden and stone shovels dig sand and hot sand into sand clumps.
+- Bottles are now craftable
+  - Melt two sand clumps over a fire to make a bottle.
+- Use /tp home in a cheats-enabled world to teleport to your bed or world spawn.
+
+### Nerfs
+
+- Stone tools and weapons now need their wooden one in the recipe.
+
+### Fixes
+
+- On a server, NPCs stand in the same spot for everyone, and you talk to them from where the prompt shows.
+- Multiplayer connections are more secure
+
 ## 1.2.2 - December 27, 2026
 
 Server fixes and polish.
@@ -10,7 +33,6 @@ Server fixes and polish.
 
 - On a server, trees, grass and rocks in newly loaded areas could stop breaking. They now work everywhere.
 - Inventory, menus and the pause screen scroll with the same scroll bar as the rest of the game, including on phones.
-- The title screen's seated figures face the fire from whatever heat source the camp has.
 
 ## 1.2.1 - December 27, 2026
 
