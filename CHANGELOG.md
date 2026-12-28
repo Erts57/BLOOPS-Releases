@@ -2,6 +2,20 @@
 
 What changed in each version of BLOOPS, newest first.
 
+## 1.4.1 - December 27, 2026
+
+Each world gets its own picture, plus a few fixes.
+
+### New
+
+- Saved worlds show a coastline drawn from their seed.
+
+### Fixes
+
+- On a server, climbing a ladder or jumping off a cliff no longer pulls you back.
+- The interact prompt hides during a boss intro.
+- God mode turns off when you leave a world and doesn't carry onto other worlds.
+
 ## 1.4.0 - December 27, 2026
 
 Survival bites back.
